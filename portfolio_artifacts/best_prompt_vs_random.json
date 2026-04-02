@@ -1,0 +1,49 @@
+{
+  "opponent_kind": "random",
+  "prompt_style": "exploit",
+  "match_result": {
+    "hands_played": 15,
+    "hero_final_stack": 234,
+    "opponent_final_stack": 166,
+    "hero_net_chips": 34,
+    "hero_bb_per_hand": 1.1333333333333333
+  },
+  "decision_log_path": "grok_poker_agent\\outputs_live_study_v1\\exploit\\random_decision_logs.jsonl",
+  "memory_snapshot_path": "grok_poker_agent\\outputs_live_study_v1\\exploit\\random_memory_snapshot.jsonl",
+  "summary_path": "grok_poker_agent\\outputs_live_study_v1\\exploit\\random_summary.json",
+  "decision_count": 35,
+  "fallback_rate": 0.0,
+  "parse_success_rate": 1.0,
+  "live_decisions_used": 35,
+  "api_failures": 0,
+  "average_confidence": 0.8542857142857143,
+  "average_input_tokens": 631.7714285714286,
+  "average_output_tokens": 44.65714285714286,
+  "average_cached_tokens": 197.25714285714287,
+  "total_input_tokens": 22112,
+  "total_output_tokens": 1563,
+  "total_cached_tokens": 6904,
+  "fallback_reason_counts": {
+    "none": 35
+  },
+  "opponent_summary": {
+    "opponent_name": "Random",
+    "total_decisions": 26,
+    "fold_rate": 0.0,
+    "call_rate": 0.6923076923076923,
+    "raise_rate": 0.3076923076923077,
+    "preflop_raise_rate": 0.5555555555555556,
+    "postflop_raise_rate": 0.17647058823529413,
+    "showdowns_seen": 4,
+    "recent_notes": [
+      "hand 6: turn raise_half_pot, result +2.0 BB",
+      "hand 7: river check_call, result -24.0 BB",
+      "hand 8: turn check_call, result -8.0 BB",
+      "hand 10: preflop raise_half_pot, result +1.0 BB",
+      "hand 12: river raise_half_pot, result +4.0 BB",
+      "hand 14: turn check_call, result +0.0 BB"
+    ]
+  },
+  "strategy_selection_log_path": null,
+  "strategy_usage_counts": {}
+}

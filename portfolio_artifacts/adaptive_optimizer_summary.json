@@ -1,0 +1,413 @@
+{
+  "generated_at": "2026-04-01T20:49:44",
+  "live_mode": true,
+  "passes": 2,
+  "hands_per_match": 15,
+  "prompt_styles": [
+    "baseline",
+    "concise",
+    "exploit"
+  ],
+  "memory_modes": [
+    "balanced",
+    "recent",
+    "positive"
+  ],
+  "opponents": [
+    "intermediate",
+    "advanced"
+  ],
+  "totals": {
+    "matches": 4,
+    "hands_played": 60,
+    "weighted_average_bb_per_hand": 0.49166666666666664
+  },
+  "best_strategy_by_opponent": [
+    {
+      "opponent_kind": "advanced",
+      "strategy_key": "baseline__recent",
+      "prompt_style": "baseline",
+      "memory_selection_mode": "recent",
+      "fallback_policy_kind": "heuristic"
+    },
+    {
+      "opponent_kind": "intermediate",
+      "strategy_key": "exploit__balanced",
+      "prompt_style": "exploit",
+      "memory_selection_mode": "balanced",
+      "fallback_policy_kind": "heuristic_aggressive"
+    }
+  ],
+  "strategy_leaderboard": [
+    {
+      "strategy_key": "exploit__balanced",
+      "prompt_style": "exploit",
+      "memory_selection_mode": "balanced",
+      "fallback_policy_kind": "heuristic_aggressive",
+      "selection_count": 10,
+      "average_reward_bb": 1.5
+    },
+    {
+      "strategy_key": "baseline__recent",
+      "prompt_style": "baseline",
+      "memory_selection_mode": "recent",
+      "fallback_policy_kind": "heuristic",
+      "selection_count": 9,
+      "average_reward_bb": 1.2777777777777777
+    },
+    {
+      "strategy_key": "baseline__balanced",
+      "prompt_style": "baseline",
+      "memory_selection_mode": "balanced",
+      "fallback_policy_kind": "heuristic",
+      "selection_count": 7,
+      "average_reward_bb": 0.8571428571428571
+    },
+    {
+      "strategy_key": "concise__recent",
+      "prompt_style": "concise",
+      "memory_selection_mode": "recent",
+      "fallback_policy_kind": "heuristic_tight",
+      "selection_count": 9,
+      "average_reward_bb": 0.7777777777777778
+    },
+    {
+      "strategy_key": "concise__balanced",
+      "prompt_style": "concise",
+      "memory_selection_mode": "balanced",
+      "fallback_policy_kind": "heuristic_tight",
+      "selection_count": 5,
+      "average_reward_bb": 0.6
+    },
+    {
+      "strategy_key": "exploit__recent",
+      "prompt_style": "exploit",
+      "memory_selection_mode": "recent",
+      "fallback_policy_kind": "heuristic_aggressive",
+      "selection_count": 4,
+      "average_reward_bb": 0.375
+    },
+    {
+      "strategy_key": "exploit__positive",
+      "prompt_style": "exploit",
+      "memory_selection_mode": "positive",
+      "fallback_policy_kind": "heuristic_aggressive",
+      "selection_count": 11,
+      "average_reward_bb": -0.18181818181818182
+    },
+    {
+      "strategy_key": "baseline__positive",
+      "prompt_style": "baseline",
+      "memory_selection_mode": "positive",
+      "fallback_policy_kind": "heuristic",
+      "selection_count": 3,
+      "average_reward_bb": -1.8333333333333333
+    },
+    {
+      "strategy_key": "concise__positive",
+      "prompt_style": "concise",
+      "memory_selection_mode": "positive",
+      "fallback_policy_kind": "heuristic_tight",
+      "selection_count": 2,
+      "average_reward_bb": -4.5
+    }
+  ],
+  "bandit_snapshot": {
+    "exploration_c": 1.4,
+    "reward_clip_bb": 10.0,
+    "strategy_catalog": [
+      {
+        "key": "baseline__balanced",
+        "prompt_style": "baseline",
+        "memory_selection_mode": "balanced",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic"
+      },
+      {
+        "key": "baseline__recent",
+        "prompt_style": "baseline",
+        "memory_selection_mode": "recent",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic"
+      },
+      {
+        "key": "baseline__positive",
+        "prompt_style": "baseline",
+        "memory_selection_mode": "positive",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic"
+      },
+      {
+        "key": "concise__balanced",
+        "prompt_style": "concise",
+        "memory_selection_mode": "balanced",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic_tight"
+      },
+      {
+        "key": "concise__recent",
+        "prompt_style": "concise",
+        "memory_selection_mode": "recent",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic_tight"
+      },
+      {
+        "key": "concise__positive",
+        "prompt_style": "concise",
+        "memory_selection_mode": "positive",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic_tight"
+      },
+      {
+        "key": "exploit__balanced",
+        "prompt_style": "exploit",
+        "memory_selection_mode": "balanced",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic_aggressive"
+      },
+      {
+        "key": "exploit__recent",
+        "prompt_style": "exploit",
+        "memory_selection_mode": "recent",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic_aggressive"
+      },
+      {
+        "key": "exploit__positive",
+        "prompt_style": "exploit",
+        "memory_selection_mode": "positive",
+        "max_memories": 4,
+        "fallback_policy_kind": "heuristic_aggressive"
+      }
+    ],
+    "contexts": {
+      "advanced": {
+        "best_strategy_key": "baseline__recent",
+        "arms": [
+          {
+            "context": "advanced",
+            "strategy_key": "baseline__recent",
+            "selection_count": 8,
+            "reward_sum": 12.5,
+            "average_reward": 1.5625,
+            "last_reward": -0.5
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "baseline__balanced",
+            "selection_count": 4,
+            "reward_sum": 5.5,
+            "average_reward": 1.375,
+            "last_reward": -10.0
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "concise__recent",
+            "selection_count": 7,
+            "reward_sum": 8.0,
+            "average_reward": 1.1428571428571428,
+            "last_reward": -8.0
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "concise__balanced",
+            "selection_count": 4,
+            "reward_sum": 4.0,
+            "average_reward": 1.0,
+            "last_reward": -1.0
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "exploit__recent",
+            "selection_count": 3,
+            "reward_sum": 2.5,
+            "average_reward": 0.8333333333333334,
+            "last_reward": -1.0
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "exploit__positive",
+            "selection_count": 1,
+            "reward_sum": -0.5,
+            "average_reward": -0.5,
+            "last_reward": -0.5
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "baseline__positive",
+            "selection_count": 1,
+            "reward_sum": -1.0,
+            "average_reward": -1.0,
+            "last_reward": -1.0
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "exploit__balanced",
+            "selection_count": 1,
+            "reward_sum": -2.0,
+            "average_reward": -2.0,
+            "last_reward": -2.0
+          },
+          {
+            "context": "advanced",
+            "strategy_key": "concise__positive",
+            "selection_count": 1,
+            "reward_sum": -8.0,
+            "average_reward": -8.0,
+            "last_reward": -8.0
+          }
+        ]
+      },
+      "intermediate": {
+        "best_strategy_key": "exploit__balanced",
+        "arms": [
+          {
+            "context": "intermediate",
+            "strategy_key": "exploit__balanced",
+            "selection_count": 9,
+            "reward_sum": 17.0,
+            "average_reward": 1.8888888888888888,
+            "last_reward": -1.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "baseline__balanced",
+            "selection_count": 3,
+            "reward_sum": 0.5,
+            "average_reward": 0.16666666666666666,
+            "last_reward": -1.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "exploit__positive",
+            "selection_count": 10,
+            "reward_sum": -1.5,
+            "average_reward": -0.15,
+            "last_reward": -10.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "concise__recent",
+            "selection_count": 2,
+            "reward_sum": -1.0,
+            "average_reward": -0.5,
+            "last_reward": -0.5
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "baseline__recent",
+            "selection_count": 1,
+            "reward_sum": -1.0,
+            "average_reward": -1.0,
+            "last_reward": -1.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "concise__balanced",
+            "selection_count": 1,
+            "reward_sum": -1.0,
+            "average_reward": -1.0,
+            "last_reward": -1.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "concise__positive",
+            "selection_count": 1,
+            "reward_sum": -1.0,
+            "average_reward": -1.0,
+            "last_reward": -1.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "exploit__recent",
+            "selection_count": 1,
+            "reward_sum": -1.0,
+            "average_reward": -1.0,
+            "last_reward": -1.0
+          },
+          {
+            "context": "intermediate",
+            "strategy_key": "baseline__positive",
+            "selection_count": 2,
+            "reward_sum": -4.5,
+            "average_reward": -2.25,
+            "last_reward": -4.0
+          }
+        ]
+      }
+    }
+  },
+  "matches": [
+    {
+      "pass_index": 1,
+      "opponent_kind": "intermediate",
+      "hands_played": 15,
+      "hero_net_chips": 6,
+      "hero_bb_per_hand": 0.2,
+      "strategy_usage_counts": {
+        "baseline__balanced": 3,
+        "baseline__recent": 1,
+        "baseline__positive": 1,
+        "concise__balanced": 1,
+        "concise__recent": 1,
+        "concise__positive": 1,
+        "exploit__balanced": 3,
+        "exploit__recent": 1,
+        "exploit__positive": 3
+      },
+      "summary_path": "grok_poker_agent\\optimization_live_study_v1\\pass_01\\intermediate_summary.json",
+      "strategy_selection_log_path": "grok_poker_agent\\optimization_live_study_v1\\pass_01\\intermediate_strategy_selection_logs.jsonl"
+    },
+    {
+      "pass_index": 1,
+      "opponent_kind": "advanced",
+      "hands_played": 15,
+      "hero_net_chips": 120,
+      "hero_bb_per_hand": 4.0,
+      "strategy_usage_counts": {
+        "baseline__balanced": 2,
+        "baseline__recent": 3,
+        "baseline__positive": 1,
+        "concise__balanced": 2,
+        "concise__recent": 3,
+        "concise__positive": 1,
+        "exploit__balanced": 1,
+        "exploit__recent": 1,
+        "exploit__positive": 1
+      },
+      "summary_path": "grok_poker_agent\\optimization_live_study_v1\\pass_01\\advanced_summary.json",
+      "strategy_selection_log_path": "grok_poker_agent\\optimization_live_study_v1\\pass_01\\advanced_strategy_selection_logs.jsonl"
+    },
+    {
+      "pass_index": 2,
+      "opponent_kind": "intermediate",
+      "hands_played": 15,
+      "hero_net_chips": 7,
+      "hero_bb_per_hand": 0.23333333333333334,
+      "strategy_usage_counts": {
+        "exploit__positive": 7,
+        "concise__recent": 1,
+        "baseline__positive": 1,
+        "exploit__balanced": 6
+      },
+      "summary_path": "grok_poker_agent\\optimization_live_study_v1\\pass_02\\intermediate_summary.json",
+      "strategy_selection_log_path": "grok_poker_agent\\optimization_live_study_v1\\pass_02\\intermediate_strategy_selection_logs.jsonl"
+    },
+    {
+      "pass_index": 2,
+      "opponent_kind": "advanced",
+      "hands_played": 15,
+      "hero_net_chips": -74,
+      "hero_bb_per_hand": -2.466666666666667,
+      "strategy_usage_counts": {
+        "concise__recent": 4,
+        "baseline__recent": 5,
+        "exploit__recent": 2,
+        "concise__balanced": 2,
+        "baseline__balanced": 2
+      },
+      "summary_path": "grok_poker_agent\\optimization_live_study_v1\\pass_02\\advanced_summary.json",
+      "strategy_selection_log_path": "grok_poker_agent\\optimization_live_study_v1\\pass_02\\advanced_strategy_selection_logs.jsonl"
+    }
+  ]
+}

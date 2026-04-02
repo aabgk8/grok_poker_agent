@@ -1,0 +1,49 @@
+{
+  "opponent_kind": "advanced",
+  "prompt_style": "baseline",
+  "match_result": {
+    "hands_played": 15,
+    "hero_final_stack": 285,
+    "opponent_final_stack": 115,
+    "hero_net_chips": 85,
+    "hero_bb_per_hand": 2.8333333333333335
+  },
+  "decision_log_path": "grok_poker_agent\\outputs_live_study_v1\\baseline\\advanced_decision_logs.jsonl",
+  "memory_snapshot_path": "grok_poker_agent\\outputs_live_study_v1\\baseline\\advanced_memory_snapshot.jsonl",
+  "summary_path": "grok_poker_agent\\outputs_live_study_v1\\baseline\\advanced_summary.json",
+  "decision_count": 45,
+  "fallback_rate": 0.0,
+  "parse_success_rate": 1.0,
+  "live_decisions_used": 45,
+  "api_failures": 0,
+  "average_confidence": 0.9055555555555556,
+  "average_input_tokens": 649.8444444444444,
+  "average_output_tokens": 56,
+  "average_cached_tokens": 207.26666666666668,
+  "total_input_tokens": 29243,
+  "total_output_tokens": 2520,
+  "total_cached_tokens": 9327,
+  "fallback_reason_counts": {
+    "none": 45
+  },
+  "opponent_summary": {
+    "opponent_name": "Advanced",
+    "total_decisions": 39,
+    "fold_rate": 0.0,
+    "call_rate": 0.8974358974358975,
+    "raise_rate": 0.10256410256410256,
+    "preflop_raise_rate": 0.09090909090909091,
+    "postflop_raise_rate": 0.10714285714285714,
+    "showdowns_seen": 9,
+    "recent_notes": [
+      "hand 7: river raise_half_pot, result -8.0 BB",
+      "hand 8: turn check_call, result -1.0 BB",
+      "hand 9: river raise_half_pot, result +4.0 BB",
+      "hand 10: turn check_call, result -12.0 BB",
+      "hand 12: turn check_call, result -8.0 BB",
+      "hand 14: turn check_call, result +16.0 BB"
+    ]
+  },
+  "strategy_selection_log_path": null,
+  "strategy_usage_counts": {}
+}

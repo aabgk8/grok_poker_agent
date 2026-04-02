@@ -1,0 +1,49 @@
+{
+  "opponent_kind": "intermediate",
+  "prompt_style": "exploit",
+  "match_result": {
+    "hands_played": 15,
+    "hero_final_stack": 342,
+    "opponent_final_stack": 58,
+    "hero_net_chips": 142,
+    "hero_bb_per_hand": 4.733333333333333
+  },
+  "decision_log_path": "grok_poker_agent\\outputs_live_study_v1\\exploit\\intermediate_decision_logs.jsonl",
+  "memory_snapshot_path": "grok_poker_agent\\outputs_live_study_v1\\exploit\\intermediate_memory_snapshot.jsonl",
+  "summary_path": "grok_poker_agent\\outputs_live_study_v1\\exploit\\intermediate_summary.json",
+  "decision_count": 39,
+  "fallback_rate": 0.0,
+  "parse_success_rate": 1.0,
+  "live_decisions_used": 39,
+  "api_failures": 0,
+  "average_confidence": 0.891025641025641,
+  "average_input_tokens": 630.5641025641025,
+  "average_output_tokens": 50.743589743589745,
+  "average_cached_tokens": 196.10256410256412,
+  "total_input_tokens": 24592,
+  "total_output_tokens": 1979,
+  "total_cached_tokens": 7648,
+  "fallback_reason_counts": {
+    "none": 39
+  },
+  "opponent_summary": {
+    "opponent_name": "Intermediate",
+    "total_decisions": 33,
+    "fold_rate": 0.06060606060606061,
+    "call_rate": 0.8787878787878788,
+    "raise_rate": 0.06060606060606061,
+    "preflop_raise_rate": 0.08333333333333333,
+    "postflop_raise_rate": 0.047619047619047616,
+    "showdowns_seen": 6,
+    "recent_notes": [
+      "hand 6: turn check_call, result +4.0 BB",
+      "hand 7: flop fold, result -2.0 BB",
+      "hand 8: river fold, result -8.0 BB",
+      "hand 10: turn check_call, result -16.0 BB",
+      "hand 12: flop raise_half_pot, result +1.0 BB",
+      "hand 14: turn check_call, result -16.0 BB"
+    ]
+  },
+  "strategy_selection_log_path": null,
+  "strategy_usage_counts": {}
+}

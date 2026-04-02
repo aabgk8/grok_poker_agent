@@ -1,0 +1,10 @@
+name: grok_poker_agent
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=2.2
+  - pandas=2.2
+  - pip:
+      - openai>=1.76.0
